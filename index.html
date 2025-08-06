@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guest House Cominka</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/load.js" defer></script>
+    <script src="js/script.js" defer></script>
+    <script src="js/dark-theme.js" defer></script>
+</head>
+<body>
+    <!-- ロード画面 -->
+    <div id="loading">
+        <img class="spinner" src="https://assets.codepen.io/85188/loading.png" alt="">
+    </div>
+    <!-- ヘッダー -->
+     <header>
+        <h1>
+            <a href="index.html" class="logo">
+                <img src="img/logo_b.svg" alt="古民家のロゴ">
+            </a>
+        </h1>
+        <nav>
+            <ul>
+                <li><a href="index.html#about">楽交とは</a></li>
+                <li><a href="index.html#café">caféについて</a></li>
+                <li><a href="index.html#locate">位置情報</a></li>
+                <li><a href="index.html#event">イベント情報</a></li>
+                <li><a href="index.html#contact">お問い合わせ</a></li>
+                <li><button id='Btn'>ダークモードに変更</button></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- ヒーローセクション -->
+     <section class="hero">
+        <h2>Guest House Cominka</h2>
+        <h2>～楽交～</h2>
+        <a href="#about">
+            <img src="img/down.png" alt="下へスクロール">
+        </a>
+     </section>
+     <div class="container">
+        <a href="#" class="elm">TOPページに戻る</a>
+     </div>
+     <!-- メイン -->
+     <main>
+        <!-- 楽交とは -->
+         <section class="main-section about" id="about">
+            <div class="container">
+                <div class="heading-group1">
+                    <h2>楽交とは</h2>
+                </div>
+                <div class="layout">
+                    <div class="image">
+                        <img src="img/g01@2x.jpg" alt="古民家の写真">
+                    </div>
+                    <div class="text">
+                        <img src="img/logo_b.svg" alt="古民家のロゴ">
+                        <h3>みんなで楽しく交流できる場所</h3>
+                        <p>「楽交」では、空き家の改築によるみんなが楽しく交流できる場所づくりを行っております。</p>
+                        <p>またコミン家では宿泊やカフェ、ボードゲーム大会、その他イベントを行っております。</p>
+                    </div>
+                </div>
+            </div>
+         </section>
+         <!-- caféについて -->
+    <section class="main-section café" id="café">
+            <div class="container">
+                <div class="layout">
+                    <div class="text">
+                        <div class="heading-group2">
+                            <h2>caféについて</h2>
+                        </div>
+                        <h3>Café 茉莉花</h3>
+                        <dl>
+                            <dt>営業日</dt>
+                            <dd>毎週日曜日</dd>
+                            <dt>営業時間</dt>
+                            <dd>AM 11:30 ～ PM 2:30</dd>
+                            <dt><a href="https://www.instagram.com/coffee_matsurika/">Instagramはこちら</a></dt>
+                            <dd></dd>
+                            <dt><a href="café.html">詳細はこちら</a></dt>
+                        </dl>
+                    </div>
+                    <div class="image">
+                        <img src="img/g04@2x.jpg" alt="カフェの写真">
+                    </div>
+                </div>
+            </div>
+    </section>
+        <!-- 位置情報 -->
+        <section class="main-section locate" id="locate">
+            <div class="container">
+                <div class="layout">
+                <div class="text">
+                <div class="heading-group1">
+                    <h2>位置情報</h2>
+                </div>
+                <h3>
+                    コミン家 ゲストハウス カフェ
+                    <span>Cominka</span>
+                </h3>
+                <dl>
+                    <dt>住所</dt>
+                    <dd>〒391-0011 長野県茅野市玉川7401</dd>
+                    <dt>電話番号</dt>
+                    <dd>080-7997-7297</dd>
+                </dl>
+                </div>
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9487.005114112466!2d138.2102493524164!3d35.98424922153236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c5b7ba46cb33f%3A0x115f236ebfc561f7!2z44Kz44Of44Oz5a62IOOCsuOCueODiOODj-OCpuOCuSDjgqvjg5XjgqcgQ29taW5rYQ!5e1!3m2!1sja!2sjp!4v1752904681728!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                </div>
+            </div>
+          </section>
+        <!-- イベント情報 -->
+         <section class="main-section event" id="event">
+            <div class="container">
+                <div class="layout">
+                <div class="text">
+                <div class="heading-group2">
+                    <h2>イベント情報</h2>
+                </div>
+                <h3>コミン家 行事予定表</h3>
+                <div class="calendar">
+                    <iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Asia%2FTokyo&showPrint=0&title=%E3%82%B3%E3%83%9F%E3%83%B3%E5%AE%B6%20%E8%A1%8C%E4%BA%8B%E4%BA%88%E5%AE%9A%E8%A1%A8&src=MWNqcnNpazk2NWEzcW5mNzFubHI4cmJpbmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23b39ddb" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+                </div>
+                </div>
+                </div>
+            </div>
+         </section>
+        <!-- お問い合わせ -->
+          <section class="main-section contact" id="contact">
+            <div class="container">
+                <div class="heading-group1">
+                    <h2>お問い合わせ</h2>
+                </div>
+                <div class="text">
+                <p>ご予約はもちろん、コミン家に関することなら何でもお気軽にお問い合わせください</p>
+                </div>
+                <div class="layout">
+                <div class="tel">
+                <p class="label">電話でのお問い合わせはこちら</p>
+                <a href="tel:080-7997-7297" class="number">
+                <img src="img/OIP.webp"alt="電話アイコン">
+                080-7997-7297
+                </a>
+                </div>
+                <div class="form">
+                <p class="label">フォームでのお問い合わせはこちら</p>
+                <a href="contact.html"class="button">お問い合わせフォームへ</a>
+                </div>
+                </div>
+            </div>
+          </section>
+        </main>
+    <!-- フッター -->
+    <footer>
+        <div class="layout">
+        <a href="index.html" class="logo">
+        <img src="img/logo_w.svg" alt="古民家のロゴ">
+        </a>
+        <nav>
+        <ul>
+        <li>
+        <a href="index.html#about">楽交とは</a>
+        </li>
+        <li>
+        <a href="index.html#café">caféについて</a>
+        </li>
+        <li>
+        <a href="index.html#locate">位置情報</a>
+        </li>
+        <li>
+        <a href="index.html#event">イベント情報</a>
+        </li>
+        <li>
+        <a href="index.html#contact">お問い合わせ</a>
+        </li>
+        </ul>
+        </div>
+        </nav>
+        <p class="copyright">&copy;2025 コミン家</p>
+        </footer>
+</body>
+</html>

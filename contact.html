@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お問い合わせページ</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/load.js" defer></script>
+    <script src="js/script.js" defer></script>
+    <script src="js/dark-theme.js" defer></script>
+</head>
+<body>
+    <!-- ロード画面 -->
+    <div id="loading">
+        <img class="spinner" src="https://assets.codepen.io/85188/loading.png" alt="">
+    </div>
+    <!-- ヘッダー -->
+    <header>
+        <h1>
+            <a href="index.html" class="logo">
+                <img src="img/logo_b.svg" alt="古民家のロゴ">
+            </a>
+        </h1>
+        <nav>
+            <ul>
+                <li><a href="index.html#about">楽交とは</a></li>
+                <li><a href="index.html#café">caféについて</a></li>
+                <li><a href="index.html#locate">位置情報</a></li>
+                <li><a href="index.html#event">イベント情報</a></li>
+                <li><a href="index.html#contact">お問い合わせ</a></li>
+                <li><button id='Btn'>ダークモードに変更</button></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <a href="#" class="elm">TOPページに戻る</a>
+     </div>
+     <!-- メイン -->
+    <main class="lower-main">
+        <!-- お問い合わせフォーム -->
+        <div class="lower-heading-group">
+            <h2>お問い合わせ</h2>
+            <p>コミン家に関することなら何でもお気軽にお問い合わせください</p>
+        </div>
+        <form class="form-box" action="https://api.staticforms.xyz/submit" method="post">
+            <input type="hidden" name="accessKey" value="sf_mlcg50h2dlb1enmga35419m1">
+            <input type="hidden" name="redirectTo" value="http://127.0.0.1:5500/send.html">
+            <div class="form-item">
+            <label>お名前</label>
+            <input type="text" name="name" placeholder="例）山田太郎">
+            </div>
+            <div class="form-item">
+            <label>メールアドレス</label>
+            <input type="email" name="email" placeholder="例）taroyamada@example.com">
+            </div>
+            <div class="form-item">
+            <label>お問い合わせ内容</label>
+            <textarea rows="7" name="message" placeholder="お問い合わせ内容をご入力ください。"></textarea>
+            </div>
+            <div class="form-item">
+            <button type="submit">送信する</button>
+            </div>
+        </form>
+    </main>
+    <!-- フッター -->
+    <footer>
+        <div class="layout">
+        <a href="index.html" class="logo">
+        <img src="img/logo_w.svg" alt="古民家のロゴ">
+        </a>
+        <nav>
+        <ul>
+        <li>
+        <a href="index.html#about">楽交とは</a>
+        </li>
+        <li>
+        <a href="index.html#café">caféについて</a>
+        </li>
+        <li>
+        <a href="index.html#locate">位置情報</a>
+        </li>
+        <li>
+        <a href="index.html#event">イベント情報</a>
+        </li>
+        <li>
+        <a href="index.html#contact">お問い合わせ</a>
+        </li>
+        </ul>
+        </div>
+        </nav>
+        <p class="copyright">&copy;2025 コミン家</p>
+    </footer>
+</body>
+</html>
